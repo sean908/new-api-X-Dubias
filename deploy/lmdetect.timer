@@ -1,0 +1,12 @@
+[Unit]
+Description=Run LMDET once per day
+
+[Timer]
+OnCalendar=*-*-* 03:15:00
+RandomizedDelaySec=15m
+Persistent=true
+AccuracySec=1m
+Unit=lmdetect.service
+
+[Install]
+WantedBy=timers.target

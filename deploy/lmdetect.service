@@ -1,0 +1,23 @@
+[Unit]
+Description=LMDET New API channel detection
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=lmdetect
+Group=lmdetect
+WorkingDirectory=/opt/lmdetect
+Environment=PYTHONUNBUFFERED=1
+Environment=NPM_CONFIG_CACHE=/opt/lmdetect/cache/npm
+ExecStart=/opt/lmdetect/.venv/bin/lmdetect --config /opt/lmdetect/config/lm-detect-new-api.json run
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/lmdetect/cache /opt/lmdetect/data /opt/lmdetect/logs /opt/lmdetect/reports
+TimeoutStartSec=1h
+KillMode=control-group
+KillSignal=SIGINT
+TimeoutStopSec=30s

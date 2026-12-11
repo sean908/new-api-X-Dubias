@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lmdetect-new-api"
+dynamic = ["version"]
+description = "Detect cross-channel model confidence and safely tune New API channels"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+lmdetect = "lmdetect.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.dynamic]
+version = {attr = "lmdetect._version.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

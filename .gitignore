@@ -1,0 +1,36 @@
+# Credentials and local environment files
+.env
+.env.*
+!.env.example
+
+# Generated runtime state
+/data/
+/logs/
+/reports/
+*.sqlite3
+*.sqlite3-*
+/.venv/
+/venv/
+
+# Local reference material and agent workspace files
+/relatives/
+/.scratch/
+/.dev-docs/
+/.agents/
+/.claude/
+/docs/
+/AGENTS.md
+/GLOSSARY.md
+
+# Tests containing credential values remain local
+/tests/test_cli_detector.py
+/tests/test_newapi_client.py
+/tests/test_service.py
+/tests/test_sse_proxy.py
+
+# Editor and Python artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/

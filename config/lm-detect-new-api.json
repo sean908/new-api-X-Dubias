@@ -1,0 +1,25 @@
+{
+  "mode": "dry_run",
+  "env_file": ".env",
+  "new_api": {
+    "base_url_env": "BASE_URL",
+    "model_api_key_env": "NEW_API_MODEL_API_KEY",
+    "admin_access_token_env": "NEW_API_ADMIN_TOKEN"
+  },
+  "target_model": "gpt-6.1-sol",
+  "reference_model_id": null,
+  "low_confidence": 88,
+  "high_confidence": 95,
+  "confirmed_capabilities": [],
+  "detector": {
+    "package": "lmfpd@0.0.1796750930111",
+    "count": 3,
+    "timeout_seconds": 480
+  },
+  "channels": [
+    { "id": 1, "request_model": null, "provider_name": null },
+    { "id": 3, "request_model": null, "provider_name": null },
+    { "id": 18, "request_model": null, "provider_name": null },
+    { "id": 30, "request_model": null, "provider_name": null }
+  ]
+}
